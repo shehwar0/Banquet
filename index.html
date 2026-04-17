@@ -1,0 +1,1838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Grand Banquet is Karachi's premier luxury venue for weddings, corporate dinners, galas, engagements, product launches, and private celebrations.">
+  <meta name="theme-color" content="#C9A84C">
+  <title>The Grand Banquet | Premium Event Venue in Karachi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <style>
+    :root {
+      --espresso: #1A1208;
+      --gold: #C9A84C;
+      --cream: #FAF7F2;
+      --muted: #6B5E4E;
+      --white: #FFFFFF;
+      --danger: #B3261E;
+
+      --font-heading: "Cormorant Garamond", serif;
+      --font-body: "Inter", sans-serif;
+
+      --container: min(92%, 76rem);
+      --space-1: clamp(0.6rem, 1.5vw, 0.9rem);
+      --space-2: clamp(0.9rem, 2vw, 1.2rem);
+      --space-3: clamp(1.2rem, 2.8vw, 1.7rem);
+      --space-4: clamp(1.8rem, 4vw, 2.8rem);
+      --space-5: clamp(2.4rem, 5vw, 4.2rem);
+      --space-6: clamp(3.2rem, 6vw, 5.8rem);
+
+      --text-sm: clamp(0.85rem, 1.8vw, 0.95rem);
+      --text-md: clamp(1rem, 2vw, 1.125rem);
+      --text-lg: clamp(1.1rem, 2.5vw, 1.35rem);
+      --text-xl: clamp(1.35rem, 3.5vw, 2rem);
+      --text-xxl: clamp(2rem, 6vw, 3.8rem);
+
+      --shadow-soft: 0 12px 30px rgba(26, 18, 8, 0.12);
+      --shadow-card: 0 16px 34px rgba(26, 18, 8, 0.08);
+      --transition: all 0.3s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--espresso);
+      background: var(--cream);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      display: block;
+    }
+
+    a,
+    button,
+    input,
+    select,
+    textarea,
+    .dot,
+    .lightbox-btn {
+      min-height: 44px;
+      min-width: 44px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: var(--container);
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: var(--space-6) 0;
+      position: relative;
+    }
+
+    .section::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 4%;
+      right: 4%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201, 168, 76, 0.6), transparent);
+    }
+
+    .bg-cream {
+      background: var(--cream);
+    }
+
+    .bg-white {
+      background: var(--white);
+    }
+
+    .section-label {
+      display: inline-block;
+      margin-bottom: var(--space-2);
+      color: var(--gold);
+      font-size: clamp(0.72rem, 1.9vw, 0.8rem);
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      font-weight: 600;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: var(--font-heading);
+      font-style: italic;
+      line-height: 1.1;
+      letter-spacing: 0.01em;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 5.6vw, 3.5rem);
+      margin-bottom: var(--space-2);
+    }
+
+    .section-intro {
+      max-width: 42rem;
+      color: var(--muted);
+      font-size: var(--text-md);
+      margin-bottom: var(--space-4);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--gold);
+      padding: 0.75rem 1.1rem;
+      font-size: var(--text-sm);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 0;
+      transition: var(--transition);
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background: var(--gold);
+      color: var(--espresso);
+      outline: none;
+    }
+
+    .btn-filled {
+      background: var(--gold);
+      color: var(--espresso);
+    }
+
+    .btn-filled:hover,
+    .btn-filled:focus-visible {
+      background: transparent;
+      color: var(--gold);
+    }
+
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: var(--transition);
+    }
+
+    .site-header.scrolled {
+      background: rgba(250, 247, 242, 0.96);
+      box-shadow: 0 10px 28px rgba(26, 18, 8, 0.12);
+      backdrop-filter: blur(8px);
+    }
+
+    .nav {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: clamp(4rem, 10vw, 5.4rem);
+      padding: 0.45rem 0;
+    }
+
+    .logo {
+      display: inline-flex;
+      flex-direction: column;
+      color: var(--white);
+      transition: var(--transition);
+      z-index: 1101;
+    }
+
+    .site-header.scrolled .logo {
+      color: var(--espresso);
+    }
+
+    .logo strong {
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      line-height: 1;
+    }
+
+    .logo span {
+      color: var(--gold);
+      font-size: 0.65rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      margin-top: 0.35rem;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .logo span::before,
+    .logo span::after {
+      content: "";
+      width: 0.8rem;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.8;
+    }
+
+    .hamburger {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.28rem;
+      width: 48px;
+      height: 48px;
+      border: 1px solid rgba(201, 168, 76, 0.4);
+      background: rgba(26, 18, 8, 0.4);
+      padding-inline: 0.7rem;
+      cursor: pointer;
+      z-index: 1101;
+      transition: var(--transition);
+      border-radius: 0;
+    }
+
+    .site-header.scrolled .hamburger {
+      background: rgba(250, 247, 242, 0.95);
+    }
+
+    .hamburger span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background: var(--gold);
+      transition: var(--transition);
+      transform-origin: center;
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: translateY(6px) rotate(45deg);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: translateY(-6px) rotate(-45deg);
+    }
+
+    .nav-menu {
+      position: fixed;
+      inset: 0;
+      background: rgba(26, 18, 8, 0.46);
+      display: flex;
+      justify-content: flex-end;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+      z-index: 1100;
+    }
+
+    .nav-menu.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .nav-panel {
+      width: min(84vw, 22rem);
+      height: 100%;
+      background: rgba(26, 18, 8, 0.98);
+      border-left: 1px solid rgba(201, 168, 76, 0.35);
+      box-shadow: -16px 0 34px rgba(26, 18, 8, 0.24);
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+      padding: clamp(5rem, 11vw, 6rem) var(--space-3) var(--space-3);
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .nav-menu.active .nav-panel {
+      transform: translateX(0);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-3);
+      width: 100%;
+    }
+
+    .nav-link {
+      color: var(--white);
+      font-size: clamp(1.15rem, 4vw, 1.4rem);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 0.35rem 0;
+      width: 100%;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus-visible {
+      color: var(--gold);
+      outline: none;
+    }
+
+    .nav-cta {
+      margin-top: var(--space-2);
+      width: 100%;
+    }
+
+    .nav-cta .btn {
+      width: 100%;
+    }
+
+    .hero {
+      min-height: 100vh;
+      min-height: 600px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      background-image: linear-gradient(to top, rgba(26, 18, 8, 0.72), rgba(26, 18, 8, 0.25)), url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      color: var(--white);
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 80% 20%, rgba(201, 168, 76, 0.18), transparent 40%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      width: var(--container);
+      margin-inline: auto;
+      text-align: center;
+      padding-top: clamp(5.5rem, 15vw, 8rem);
+      padding-bottom: var(--space-6);
+    }
+
+    .hero .section-label {
+      color: var(--gold);
+      margin-bottom: var(--space-3);
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 80px);
+      max-width: 18ch;
+      margin-inline: auto;
+    }
+
+    .hero p {
+      margin-top: var(--space-2);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: clamp(1rem, 2.5vw, 1.35rem);
+    }
+
+    .hero-cta {
+      margin-top: var(--space-4);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-2);
+    }
+
+    .hero-cta .btn {
+      width: 100%;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      left: 50%;
+      bottom: 1.1rem;
+      transform: translateX(-50%);
+      color: rgba(255, 255, 255, 0.95);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      z-index: 1;
+    }
+
+    .chevron {
+      width: 0.85rem;
+      height: 0.85rem;
+      border-right: 2px solid var(--gold);
+      border-bottom: 2px solid var(--gold);
+      transform: rotate(45deg);
+      animation: floatDown 1.6s ease-in-out infinite;
+    }
+
+    @keyframes floatDown {
+      0%,
+      100% { transform: rotate(45deg) translate(0, 0); opacity: 0.4; }
+      50% { transform: rotate(45deg) translate(4px, 4px); opacity: 1; }
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid rgba(201, 168, 76, 0.4);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.4);
+    }
+
+    .stat-card {
+      padding: var(--space-4) var(--space-2);
+      text-align: center;
+      border-bottom: 1px solid rgba(201, 168, 76, 0.25);
+    }
+
+    .stat-card:last-child {
+      border-bottom: 0;
+    }
+
+    .stat-icon {
+      width: 2.2rem;
+      height: 2.2rem;
+      margin-inline: auto;
+      margin-bottom: 0.7rem;
+      color: var(--gold);
+    }
+
+    .stat-card h3 {
+      font-size: var(--text-xl);
+      margin-bottom: 0.25rem;
+    }
+
+    .stat-card p {
+      color: var(--muted);
+      font-size: var(--text-sm);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .events-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-3);
+    }
+
+    .event-card {
+      position: relative;
+      min-height: clamp(15rem, 52vw, 22rem);
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+    }
+
+    .event-card img {
+      height: 100%;
+      transition: transform 0.4s ease;
+    }
+
+    .event-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(26, 18, 8, 0.9), rgba(26, 18, 8, 0.28));
+      padding: var(--space-3);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      color: var(--white);
+    }
+
+    .event-overlay h3 {
+      font-size: clamp(1.5rem, 3.8vw, 1.95rem);
+    }
+
+    .event-overlay p {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: var(--transition);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: var(--text-sm);
+    }
+
+    .event-overlay p::before {
+      content: "";
+      display: block;
+      width: 2.4rem;
+      height: 1px;
+      background: var(--gold);
+      margin: 0.75rem 0;
+    }
+
+    .event-card.active img,
+    .event-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .event-card.active .event-overlay p,
+    .event-card:hover .event-overlay p {
+      max-height: 8rem;
+      opacity: 1;
+    }
+
+    .gallery-grid {
+      column-count: 1;
+      column-gap: var(--space-2);
+    }
+
+    .gallery-item {
+      break-inside: avoid;
+      margin-bottom: var(--space-2);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+    }
+
+    .gallery-item img {
+      transition: transform 0.4s ease;
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(26, 18, 8, 0.65), rgba(26, 18, 8, 0.1));
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-start;
+      padding: var(--space-2);
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 7, 3, 0.95);
+      z-index: 1300;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.2rem;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: min(94vw, 1200px);
+      max-height: 80vh;
+      object-fit: contain;
+    }
+
+    .lightbox-btn {
+      position: absolute;
+      border: 1px solid rgba(201, 168, 76, 0.9);
+      background: rgba(26, 18, 8, 0.7);
+      color: var(--gold);
+      width: 60px;
+      height: 60px;
+      font-size: 1.6rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-radius: 0;
+      transition: var(--transition);
+    }
+
+    .lightbox-btn:hover,
+    .lightbox-btn:focus-visible {
+      background: var(--gold);
+      color: var(--espresso);
+      outline: none;
+    }
+
+    .lightbox-close {
+      top: 1rem;
+      right: 1rem;
+    }
+
+    .lightbox-prev {
+      left: 0.6rem;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .lightbox-next {
+      right: 0.6rem;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .packages-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-3);
+    }
+
+    .package-card {
+      border: 1px solid rgba(201, 168, 76, 0.35);
+      padding: var(--space-4);
+      background: var(--white);
+      box-shadow: var(--shadow-card);
+      position: relative;
+    }
+
+    .package-card h3 {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      margin-bottom: 0.3rem;
+    }
+
+    .price {
+      color: var(--gold);
+      font-size: clamp(1.1rem, 3vw, 1.4rem);
+      font-weight: 600;
+      margin-bottom: var(--space-2);
+      letter-spacing: 0.04em;
+    }
+
+    .package-list {
+      display: grid;
+      gap: 0.6rem;
+      margin-bottom: var(--space-3);
+      color: var(--muted);
+      font-size: var(--text-sm);
+    }
+
+    .package-list li {
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .package-list li::before {
+      content: "";
+      width: 0.35rem;
+      height: 0.35rem;
+      position: absolute;
+      left: 0;
+      top: 0.65rem;
+      background: var(--gold);
+    }
+
+    .package-card.featured {
+      border: 1px solid var(--gold);
+      box-shadow: 0 20px 38px rgba(201, 168, 76, 0.22);
+    }
+
+    .badge {
+      position: absolute;
+      top: 0.9rem;
+      right: 0.9rem;
+      background: var(--gold);
+      color: var(--espresso);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 0.3rem 0.5rem;
+      font-weight: 700;
+    }
+
+    .testimonial-wrap {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(201, 168, 76, 0.35);
+      background: var(--white);
+      box-shadow: var(--shadow-soft);
+      padding: var(--space-4);
+    }
+
+    .testimonial-track {
+      display: flex;
+      transition: transform 0.45s ease;
+      touch-action: pan-y;
+    }
+
+    .testimonial {
+      min-width: 100%;
+      opacity: 0;
+      transition: opacity 0.45s ease;
+    }
+
+    .testimonial.active {
+      opacity: 1;
+    }
+
+    .quote {
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      color: var(--gold);
+      font-family: var(--font-heading);
+      line-height: 0.7;
+      margin-bottom: 0.75rem;
+    }
+
+    .testimonial p {
+      color: var(--muted);
+      font-size: var(--text-md);
+      margin-bottom: var(--space-2);
+    }
+
+    .testimonial h4 {
+      font-size: clamp(1.4rem, 3.7vw, 1.9rem);
+      margin-bottom: 0.2rem;
+    }
+
+    .testimonial span {
+      font-size: var(--text-sm);
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .dots {
+      display: flex;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-top: var(--space-2);
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      border: 1px solid var(--gold);
+      background: transparent;
+      cursor: pointer;
+      transition: var(--transition);
+      border-radius: 0;
+    }
+
+    .dot.active,
+    .dot:hover,
+    .dot:focus-visible {
+      background: var(--gold);
+      outline: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+
+    .contact-card,
+    .form-card {
+      border: 1px solid rgba(201, 168, 76, 0.35);
+      padding: var(--space-4);
+      background: var(--cream);
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 0.6rem;
+      margin-bottom: var(--space-3);
+      font-size: var(--text-md);
+      color: var(--muted);
+    }
+
+    .contact-list a {
+      color: var(--espresso);
+      font-weight: 600;
+    }
+
+    .contact-list a:hover,
+    .contact-list a:focus-visible {
+      color: var(--gold);
+      outline: none;
+    }
+
+    .map-wrap {
+      margin-top: var(--space-2);
+      border: 1px solid rgba(201, 168, 76, 0.4);
+      overflow: hidden;
+      min-height: 260px;
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      min-height: 260px;
+      border: 0;
+      display: block;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: var(--space-2);
+    }
+
+    .form-group {
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .form-group label {
+      font-weight: 600;
+      font-size: var(--text-sm);
+      color: var(--espresso);
+      letter-spacing: 0.03em;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      border: 1px solid rgba(26, 18, 8, 0.2);
+      background: var(--white);
+      padding: 0.72rem 0.75rem;
+      font: inherit;
+      color: var(--espresso);
+      border-radius: 0;
+      transition: var(--transition);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+      outline: none;
+      box-shadow: 0 0 0 2px rgba(201, 168, 76, 0.22);
+    }
+
+    .error {
+      color: var(--danger);
+      font-size: 0.78rem;
+      min-height: 1rem;
+      line-height: 1.3;
+    }
+
+    .success-msg {
+      margin-top: var(--space-2);
+      color: #196B37;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      min-height: 1.1rem;
+    }
+
+    .site-footer {
+      background: var(--espresso);
+      color: rgba(250, 247, 242, 0.92);
+      padding-top: var(--space-5);
+    }
+
+    .footer-top {
+      width: var(--container);
+      margin-inline: auto;
+      padding-bottom: var(--space-4);
+      display: grid;
+      gap: var(--space-4);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.2);
+    }
+
+    .footer-brand strong {
+      display: block;
+      font-family: var(--font-heading);
+      font-style: italic;
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      margin-bottom: 0.35rem;
+      color: var(--white);
+    }
+
+    .footer-brand p {
+      color: rgba(250, 247, 242, 0.74);
+    }
+
+    .footer-col h4 {
+      font-size: clamp(1.3rem, 3.6vw, 1.7rem);
+      margin-bottom: 0.6rem;
+      color: var(--white);
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 0.4rem;
+    }
+
+    .footer-links a:hover,
+    .footer-links a:focus-visible {
+      color: var(--gold);
+      outline: none;
+    }
+
+    .socials {
+      margin-top: var(--space-2);
+      display: flex;
+      gap: 0.7rem;
+    }
+
+    .social-link {
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(201, 168, 76, 0.5);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+    }
+
+    .social-link svg {
+      width: 1.2rem;
+      height: 1.2rem;
+    }
+
+    .social-link:hover,
+    .social-link:focus-visible {
+      background: var(--gold);
+      color: var(--espresso);
+      outline: none;
+    }
+
+    .footer-bottom {
+      width: var(--container);
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      text-align: center;
+      padding: var(--space-2) 0;
+      font-size: var(--text-sm);
+      color: rgba(250, 247, 242, 0.72);
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(26, 18, 8, 0.28);
+      z-index: 999;
+      border: 0;
+      transition: var(--transition);
+    }
+
+    .floating-whatsapp svg {
+      width: 1.4rem;
+      height: 1.4rem;
+    }
+
+    .floating-whatsapp:hover,
+    .floating-whatsapp:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(26, 18, 8, 0.32);
+      outline: none;
+    }
+
+    @media (min-width: 768px) {
+      .hero-cta {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .stat-card {
+        border-bottom: 0;
+        border-right: 1px solid rgba(201, 168, 76, 0.25);
+      }
+
+      .stat-card:last-child {
+        border-right: 0;
+      }
+
+      .events-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .gallery-grid {
+        column-count: 2;
+      }
+
+      .footer-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .footer-brand {
+        grid-column: 1 / -1;
+      }
+
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hamburger {
+        display: none;
+      }
+
+      .nav-menu {
+        position: static;
+        inset: auto;
+        background: transparent;
+        opacity: 1;
+        pointer-events: auto;
+        width: auto;
+      }
+
+      .nav-panel {
+        width: auto;
+        height: auto;
+        background: transparent;
+        border-left: 0;
+        box-shadow: none;
+        transform: none;
+        padding: 0;
+      }
+
+      .nav-links {
+        flex-direction: row;
+        align-items: center;
+        gap: 1.35rem;
+      }
+
+      .nav-link {
+        color: var(--white);
+        font-size: 0.85rem;
+        letter-spacing: 0.16em;
+        width: auto;
+        justify-content: center;
+        padding: 0.3rem 0.5rem;
+      }
+
+      .site-header.scrolled .nav-link {
+        color: var(--espresso);
+      }
+
+      .nav-link:hover,
+      .nav-link:focus-visible,
+      .site-header.scrolled .nav-link:hover,
+      .site-header.scrolled .nav-link:focus-visible {
+        color: var(--gold);
+      }
+
+      .nav-cta {
+        margin-top: 0;
+      }
+
+      .events-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .gallery-grid {
+        column-count: 3;
+      }
+
+      .packages-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .hero-content {
+        text-align: left;
+      }
+
+      .hero h1,
+      .hero p {
+        margin-inline: 0;
+      }
+
+      .hero-cta {
+        max-width: 34rem;
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .section {
+        padding: clamp(5rem, 8vw, 7rem) 0;
+      }
+
+      .nav {
+        min-height: 5.6rem;
+      }
+
+      .hero-content {
+        padding-top: 8.5rem;
+      }
+
+      .event-card {
+        min-height: 24rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#top" class="logo" aria-label="The Grand Banquet home">
+        <strong>The Grand Banquet</strong>
+        <span>Premier Venue</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <div class="nav-panel" id="navPanel">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#events">Events</a></li>
+            <li><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li><a class="nav-link" href="#packages">Packages</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-cta"><a class="btn btn-filled" href="#contact">Book Your Event</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Hero section">
+      <div class="hero-content">
+        <span class="section-label">Karachi's Premier Venue</span>
+        <h1>Where Every Moment Becomes a Memory</h1>
+        <p>Weddings | Corporate Events | Galas | Private Celebrations</p>
+        <div class="hero-cta">
+          <a href="#packages" class="btn btn-filled">Explore Packages</a>
+          <a href="#gallery" class="btn">Take a Tour</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        Scroll
+        <span class="chevron" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <section class="section bg-cream" id="about">
+      <div class="container" data-aos="fade-up">
+        <span class="section-label">About The Venue</span>
+        <h2>A Landmark For Celebrations In Karachi</h2>
+        <p class="section-intro">From intimate evenings to grand gatherings, The Grand Banquet blends timeless architecture, flawless hospitality, and expert event management to host celebrations that feel effortless and unforgettable.</p>
+
+        <div class="stats-grid" aria-label="Venue highlights">
+          <article class="stat-card">
+            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 8h16m-2 0v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8m4-4h4l2 4H8l2-4Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3>500+ Guests Capacity</h3>
+            <p>Spacious layout</p>
+          </article>
+          <article class="stat-card">
+            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="17" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M8 2v4M16 2v4M3 10h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <h3>15+ Years Experience</h3>
+            <p>Trusted expertise</p>
+          </article>
+          <article class="stat-card">
+            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="m12 3 2.76 5.6L21 9.5l-4.5 4.39 1.06 6.22L12 17.2l-5.56 2.91 1.06-6.22L3 9.5l6.24-.9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+            <h3>200+ Events Yearly</h3>
+            <p>Across all occasions</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white" id="events">
+      <div class="container">
+        <span class="section-label">Events We Host</span>
+        <h2>Every Occasion, Perfectly Curated</h2>
+        <p class="section-intro">Every event receives a custom production blueprint, from decor styling and stage design to gourmet service and guest flow management.</p>
+
+        <div class="events-grid">
+          <article class="event-card" data-aos="fade-up">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=1400&q=80" alt="Wedding and nikah ceremony setup in a banquet hall with floral decor">
+            <div class="event-overlay">
+              <h3>Weddings &amp; Nikah Ceremonies</h3>
+              <p>Romantic stage concepts, ceremonial seating, and curated dinner service for unforgettable wedding celebrations.</p>
+            </div>
+          </article>
+
+          <article class="event-card" data-aos="fade-up" data-aos-delay="80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400&q=80" alt="Corporate dinner and conference banquet setup with formal table arrangements">
+            <div class="event-overlay">
+              <h3>Corporate Dinners &amp; Conferences</h3>
+              <p>Professional ambiance, AV-ready setup, and premium hospitality for business gatherings and annual nights.</p>
+            </div>
+          </article>
+
+          <article class="event-card" data-aos="fade-up" data-aos-delay="140">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=1400&q=80" alt="Birthday gala in banquet hall with balloons and celebration decor">
+            <div class="event-overlay">
+              <h3>Birthday Galas</h3>
+              <p>Grand themed birthdays with dynamic lighting, custom dessert stations, and entertainment-friendly floor plans.</p>
+            </div>
+          </article>
+
+          <article class="event-card" data-aos="fade-up">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1400&q=80" alt="Engagement and mayun party setup in banquet hall with fairy lights">
+            <div class="event-overlay">
+              <h3>Engagement &amp; Mayun Parties</h3>
+              <p>Elegant floral compositions, signature entrances, and warm family-focused settings for vibrant pre-wedding events.</p>
+            </div>
+          </article>
+
+          <article class="event-card" data-aos="fade-up" data-aos-delay="80">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=1400&q=80" alt="Luxury banquet hall stage with draping and uplighting for product launch">
+            <div class="event-overlay">
+              <h3>Product Launches</h3>
+              <p>Impactful stage builds, media zones, and refined brand presentation for high-stakes product reveals.</p>
+            </div>
+          </article>
+
+          <article class="event-card" data-aos="fade-up" data-aos-delay="140">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1400&q=80" alt="Private family gathering in formal banquet hall seating arrangement">
+            <div class="event-overlay">
+              <h3>Private Family Gatherings</h3>
+              <p>Comfort-led layouts and bespoke menus for anniversaries, reunions, and milestone celebrations of all sizes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-cream" id="gallery">
+      <div class="container">
+        <span class="section-label">Gallery</span>
+        <h2>Inside The Grand Banquet</h2>
+        <p class="section-intro">A glimpse of our halls, décor environments, stage productions, dining experiences, and celebration-ready layouts.</p>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-aos="fade-up">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1400&q=80" alt="Formal banquet hall seating arrangement in an aerial style view">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+          <figure class="gallery-item" data-aos="fade-up" data-aos-delay="60">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=1400&q=80" alt="Elegantly decorated banquet hall with round tables and floral centerpieces">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+          <figure class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1400&q=80" alt="Banquet hall wedding reception setup with fairy lights and ambient decor">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+          <figure class="gallery-item" data-aos="fade-up">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400&q=80" alt="Corporate banquet dinner table setup with formal cutlery and seating">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+          <figure class="gallery-item" data-aos="fade-up" data-aos-delay="60">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=1400&q=80" alt="Luxury banquet hall stage with draping and warm uplighting">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+          <figure class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1400&q=80" alt="Banquet buffet spread with silver serving dishes and curated food display">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+          <figure class="gallery-item" data-aos="fade-up">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1400&q=80" alt="Banquet hall entrance with red carpet and floral arch setup">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+          <figure class="gallery-item" data-aos="fade-up" data-aos-delay="60">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=1400&q=80" alt="Birthday banquet hall with balloons cake table and festive lighting">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+          <figure class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1400&q=80" alt="Banquet hall with dance floor DJ setup and event lighting">
+            <figcaption class="gallery-overlay">View</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white" id="packages">
+      <div class="container">
+        <span class="section-label">Packages</span>
+        <h2>Tailored Packages for Every Vision</h2>
+        <p class="section-intro">Choose a package designed around your style, guest count, and celebration goals, then personalize every detail with our planning team.</p>
+
+        <div class="packages-grid" data-aos="fade-up">
+          <article class="package-card">
+            <h3>Silver</h3>
+            <p class="price">Starting Rs. 250,000</p>
+            <ul class="package-list">
+              <li>Elegant hall setup and basic floral styling</li>
+              <li>Buffet service with curated menu options</li>
+              <li>Professional event coordination support</li>
+              <li>Standard stage and ambient lighting package</li>
+            </ul>
+            <a href="#contact" class="btn btn-filled">Inquire Now</a>
+          </article>
+
+          <article class="package-card featured">
+            <span class="badge">Most Popular</span>
+            <h3>Gold</h3>
+            <p class="price">Starting Rs. 450,000</p>
+            <ul class="package-list">
+              <li>Premium décor themes with floral centerpieces</li>
+              <li>Enhanced stage design with custom draping</li>
+              <li>Live station upgrades and VIP service table</li>
+              <li>Dedicated event manager from briefing to close</li>
+            </ul>
+            <a href="#contact" class="btn btn-filled">Inquire Now</a>
+          </article>
+
+          <article class="package-card">
+            <h3>Platinum</h3>
+            <p class="price">Custom Pricing</p>
+            <ul class="package-list">
+              <li>Fully bespoke concept, décor, and guest flow</li>
+              <li>Signature culinary experience and service crew</li>
+              <li>Advanced production, lighting, and stage effects</li>
+              <li>Concierge-style planning and premium amenities</li>
+            </ul>
+            <a href="#contact" class="btn btn-filled">Inquire Now</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-cream" id="testimonials">
+      <div class="container">
+        <span class="section-label">Testimonials</span>
+        <h2>Words From Our Guests</h2>
+
+        <div class="testimonial-wrap" data-aos="fade-up">
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial active">
+              <div class="quote">"</div>
+              <p>The Grand Banquet made our wedding evening feel cinematic. Every guest complimented the décor, service rhythm, and effortless flow from nikah to dinner.</p>
+              <h4>Hira &amp; Fahad</h4>
+              <span>Wedding Reception</span>
+            </article>
+            <article class="testimonial">
+              <div class="quote">"</div>
+              <p>For our annual corporate dinner, the venue team handled AV, seating, and timing perfectly. It was polished, premium, and exactly what our brand needed.</p>
+              <h4>Saad M.</h4>
+              <span>Corporate Dinner</span>
+            </article>
+            <article class="testimonial">
+              <div class="quote">"</div>
+              <p>We hosted a birthday gala with over 300 guests and everything ran beautifully. Lighting, food, and hospitality all felt five-star from start to finish.</p>
+              <h4>Rimsha A.</h4>
+              <span>Birthday Gala</span>
+            </article>
+          </div>
+          <div class="dots" aria-label="Testimonial controls">
+            <button class="dot active" type="button" aria-label="Show testimonial 1" data-slide="0"></button>
+            <button class="dot" type="button" aria-label="Show testimonial 2" data-slide="1"></button>
+            <button class="dot" type="button" aria-label="Show testimonial 3" data-slide="2"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white" id="contact">
+      <div class="container">
+        <span class="section-label">Book Your Event</span>
+        <h2>Let Us Curate Your Next Celebration</h2>
+        <p class="section-intro">Share your event details and our team will immediately connect with you on WhatsApp to finalize planning and package recommendations.</p>
+
+        <div class="contact-grid">
+          <aside class="contact-card" data-aos="fade-up">
+            <h3 style="font-size: clamp(1.8rem, 4vw, 2.4rem); margin-bottom: 0.45rem;">Contact Details</h3>
+            <ul class="contact-list">
+              <li><strong>Address:</strong> Karachi, Pakistan</li>
+              <li><strong>Phone:</strong> <a href="tel:03295065343">03295065343</a></li>
+              <li><strong>WhatsApp:</strong> <a href="tel:03295065343">03295065343</a></li>
+            </ul>
+            <a class="btn btn-filled" href="https://wa.me/923295065343?text=Hi%2C%20I%20want%20to%20book%20an%20event%20at%20The%20Grand%20Banquet" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+            <div class="map-wrap">
+              <iframe title="Map showing Karachi, Pakistan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Karachi%2C%20Pakistan&output=embed"></iframe>
+            </div>
+          </aside>
+
+          <article class="form-card" data-aos="fade-up" data-aos-delay="100">
+            <h3 style="font-size: clamp(1.8rem, 4vw, 2.4rem); margin-bottom: var(--space-2);">Booking Form</h3>
+            <form id="bookingForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" required>
+                  <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" required>
+                  <small class="error" id="phoneError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required>
+                  <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="eventType">Event Type</label>
+                  <select id="eventType" name="eventType" required>
+                    <option value="">Select event type</option>
+                    <option value="Wedding">Wedding</option>
+                    <option value="Corporate Event">Corporate Event</option>
+                    <option value="Birthday">Birthday</option>
+                    <option value="Engagement">Engagement</option>
+                    <option value="Product Launch">Product Launch</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <small class="error" id="eventTypeError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="eventDate">Event Date</label>
+                  <input type="date" id="eventDate" name="eventDate" required>
+                  <small class="error" id="eventDateError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="guests">Number of Guests</label>
+                  <input type="number" id="guests" name="guests" min="1" required>
+                  <small class="error" id="guestsError"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Message / Special Requirements</label>
+                  <textarea id="message" name="message" rows="4" required></textarea>
+                  <small class="error" id="messageError"></small>
+                </div>
+
+                <button type="submit" class="btn btn-filled" style="width: 100%;">Send Enquiry</button>
+                <p class="success-msg" id="successMessage" aria-live="polite"></p>
+              </div>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <strong>The Grand Banquet</strong>
+        <p>Crafting memories since 2009</p>
+        <div class="socials" aria-label="Social media links">
+          <a class="social-link" href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>
+          </a>
+          <a class="social-link" href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v3H6v4h3v4h4v-4h3.2l.8-4H13V9c0-.6.4-1 1-1Z" fill="currentColor"/></svg>
+          </a>
+          <a class="social-link" href="https://wa.me/923295065343?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20The%20Grand%20Banquet" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 11.8c0 4.8-3.9 8.7-8.8 8.7-1.5 0-2.9-.4-4.1-1l-4.2 1.1 1.1-4a8.6 8.6 0 0 1-1.3-4.6c0-4.8 4-8.7 8.8-8.7a8.7 8.7 0 0 1 8.5 8.5Z" stroke="currentColor" stroke-width="1.7"/><path d="m8.4 9.3.7 2.1c.1.3.1.6-.1.8l-.4.7a6.4 6.4 0 0 0 2.8 2.7l.7-.4c.2-.2.5-.2.8-.1l2.1.7c.4.1.6.5.5.9l-.3 1.1c-.1.4-.4.7-.8.8-.7.1-1.9.1-3.6-.7-1.9-1-4.3-3.3-5.2-5.2-.8-1.7-.8-2.9-.7-3.5.1-.4.4-.7.8-.8l1.2-.3c.4-.1.8.1.9.5Z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li>Wedding &amp; Nikah Ceremonies</li>
+          <li>Corporate Dinners &amp; Conferences</li>
+          <li>Product Launches</li>
+          <li>Birthday &amp; Engagement Events</li>
+          <li>Private Family Celebrations</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul class="footer-links">
+          <li>Karachi, Pakistan</li>
+          <li><a href="tel:03295065343">03295065343</a></li>
+          <li><a href="https://wa.me/923295065343?text=Hi%2C%20I%20want%20to%20book%20an%20event%20at%20The%20Grand%20Banquet" target="_blank" rel="noopener">WhatsApp Chat</a></li>
+          <li><a href="#contact">Book Your Event</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 The Grand Banquet. All rights reserved.</p>
+      <p>Developed by ASAGUS</p>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/923295065343?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20The%20Grand%20Banquet" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 11.8c0 4.8-3.9 8.7-8.8 8.7-1.5 0-2.9-.4-4.1-1l-4.2 1.1 1.1-4a8.6 8.6 0 0 1-1.3-4.6c0-4.8 4-8.7 8.8-8.7a8.7 8.7 0 0 1 8.5 8.5Z" stroke="currentColor" stroke-width="1.7"/><path d="m8.4 9.3.7 2.1c.1.3.1.6-.1.8l-.4.7a6.4 6.4 0 0 0 2.8 2.7l.7-.4c.2-.2.5-.2.8-.1l2.1.7c.4.1.6.5.5.9l-.3 1.1c-.1.4-.4.7-.8.8-.7.1-1.9.1-3.6-.7-1.9-1-4.3-3.3-5.2-5.2-.8-1.7-.8-2.9-.7-3.5.1-.4.4-.7.8-.8l1.2-.3c.4-.1.8.1.9.5Z" fill="currentColor"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Gallery lightbox">
+    <button class="lightbox-btn lightbox-close" id="lightboxClose" type="button" aria-label="Close lightbox">X</button>
+    <button class="lightbox-btn lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous image">&lt;</button>
+    <img src="" alt="Expanded banquet gallery image" id="lightboxImage">
+    <button class="lightbox-btn lightbox-next" id="lightboxNext" type="button" aria-label="Next image">&gt;</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true, offset: 80 });
+
+    const siteHeader = document.querySelector('.site-header');
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('navMenu');
+    const navLinks = document.querySelectorAll('.nav-link, .nav-cta a');
+
+    const toggleHeaderOnScroll = () => {
+      siteHeader.classList.toggle('scrolled', window.scrollY > 30);
+    };
+
+    const openMenu = () => {
+      navMenu.classList.add('active');
+      hamburger.classList.add('active');
+      hamburger.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    };
+
+    const closeMenu = () => {
+      navMenu.classList.remove('active');
+      hamburger.classList.remove('active');
+      hamburger.setAttribute('aria-expanded', 'false');
+      if (!document.getElementById('lightbox')?.classList.contains('open')) {
+        document.body.style.overflow = '';
+      }
+    };
+
+    const toggleMenu = () => {
+      if (navMenu.classList.contains('active')) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    };
+
+    if (hamburger) {
+      hamburger.addEventListener('click', toggleMenu);
+    }
+
+    navLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        if (navMenu.classList.contains('active')) {
+          closeMenu();
+        }
+      });
+    });
+
+    document.addEventListener('click', (event) => {
+      if (!navMenu.classList.contains('active')) return;
+      if (hamburger.contains(event.target)) return;
+      closeMenu();
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1024) {
+        closeMenu();
+      }
+    });
+
+    window.addEventListener('scroll', toggleHeaderOnScroll);
+    window.addEventListener('load', toggleHeaderOnScroll);
+
+    document.querySelectorAll('.event-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        card.classList.toggle('active');
+      });
+    });
+
+    const galleryItems = Array.from(document.querySelectorAll('.gallery-item img'));
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxClose = document.getElementById('lightboxClose');
+    const lightboxPrev = document.getElementById('lightboxPrev');
+    const lightboxNext = document.getElementById('lightboxNext');
+    let currentImageIndex = 0;
+    let galleryTouchStartX = 0;
+
+    const openLightbox = (index) => {
+      currentImageIndex = index;
+      lightboxImage.src = galleryItems[index].src;
+      lightboxImage.alt = galleryItems[index].alt;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    };
+
+    const closeLightbox = () => {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+    };
+
+    const showImage = (step) => {
+      currentImageIndex = (currentImageIndex + step + galleryItems.length) % galleryItems.length;
+      lightboxImage.src = galleryItems[currentImageIndex].src;
+      lightboxImage.alt = galleryItems[currentImageIndex].alt;
+    };
+
+    galleryItems.forEach((img, index) => {
+      img.addEventListener('click', () => openLightbox(index));
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightboxPrev.addEventListener('click', () => showImage(-1));
+    lightboxNext.addEventListener('click', () => showImage(1));
+
+    lightbox.addEventListener('click', (event) => {
+      if (event.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && navMenu.classList.contains('active')) {
+        closeMenu();
+      }
+      if (!lightbox.classList.contains('open')) return;
+      if (event.key === 'Escape') closeLightbox();
+      if (event.key === 'ArrowLeft') showImage(-1);
+      if (event.key === 'ArrowRight') showImage(1);
+    });
+
+    lightbox.addEventListener('touchstart', (event) => {
+      galleryTouchStartX = event.changedTouches[0].clientX;
+    }, { passive: true });
+
+    lightbox.addEventListener('touchend', (event) => {
+      const diff = event.changedTouches[0].clientX - galleryTouchStartX;
+      if (Math.abs(diff) > 50) {
+        showImage(diff > 0 ? -1 : 1);
+      }
+    }, { passive: true });
+
+    const testimonialTrack = document.getElementById('testimonialTrack');
+    const testimonials = Array.from(document.querySelectorAll('.testimonial'));
+    const dots = Array.from(document.querySelectorAll('.dot'));
+    let currentSlide = 0;
+    let autoRotate;
+    let touchStartX = 0;
+
+    const setSlide = (index) => {
+      currentSlide = (index + testimonials.length) % testimonials.length;
+      testimonialTrack.style.transform = `translateX(-${currentSlide * 100}%)`;
+      testimonials.forEach((slide, i) => {
+        slide.classList.toggle('active', i === currentSlide);
+      });
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('active', i === currentSlide);
+      });
+    };
+
+    const startAutoRotate = () => {
+      clearInterval(autoRotate);
+      autoRotate = setInterval(() => {
+        setSlide(currentSlide + 1);
+      }, 5000);
+    };
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        setSlide(i);
+        startAutoRotate();
+      });
+    });
+
+    testimonialTrack.addEventListener('touchstart', (event) => {
+      touchStartX = event.changedTouches[0].clientX;
+    }, { passive: true });
+
+    testimonialTrack.addEventListener('touchend', (event) => {
+      const delta = event.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(delta) > 50) {
+        setSlide(delta > 0 ? currentSlide - 1 : currentSlide + 1);
+        startAutoRotate();
+      }
+    }, { passive: true });
+
+    setSlide(0);
+    startAutoRotate();
+
+    const bookingForm = document.getElementById('bookingForm');
+    const successMessage = document.getElementById('successMessage');
+
+    const fieldConfig = [
+      { id: 'name', errorId: 'nameError', label: 'Full Name' },
+      { id: 'phone', errorId: 'phoneError', label: 'Phone Number' },
+      { id: 'email', errorId: 'emailError', label: 'Email' },
+      { id: 'eventType', errorId: 'eventTypeError', label: 'Event Type' },
+      { id: 'eventDate', errorId: 'eventDateError', label: 'Event Date' },
+      { id: 'guests', errorId: 'guestsError', label: 'Number of Guests' },
+      { id: 'message', errorId: 'messageError', label: 'Message / Special Requirements' }
+    ];
+
+    const validateForm = () => {
+      let isValid = true;
+      successMessage.textContent = '';
+
+      fieldConfig.forEach((field) => {
+        const input = document.getElementById(field.id);
+        const error = document.getElementById(field.errorId);
+        const value = input.value.trim();
+
+        if (!value) {
+          error.textContent = `${field.label} is required.`;
+          isValid = false;
+          return;
+        }
+
+        if (field.id === 'email') {
+          const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!emailPattern.test(value)) {
+            error.textContent = 'Please enter a valid email address.';
+            isValid = false;
+            return;
+          }
+        }
+
+        if (field.id === 'guests' && Number(value) <= 0) {
+          error.textContent = 'Guests must be greater than 0.';
+          isValid = false;
+          return;
+        }
+
+        error.textContent = '';
+      });
+
+      return isValid;
+    };
+
+    bookingForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!validateForm()) return;
+
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const eventType = document.getElementById('eventType').value.trim();
+      const eventDate = document.getElementById('eventDate').value.trim();
+      const guests = document.getElementById('guests').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const text = `*NEW EVENT BOOKING ENQUIRY*\n\n` +
+        `*Name:* ${name}\n` +
+        `*Phone:* ${phone}\n` +
+        `*Email:* ${email}\n` +
+        `*Event Type:* ${eventType}\n` +
+        `*Event Date:* ${eventDate}\n` +
+        `*Guests:* ${guests}\n` +
+        `*Message:* ${message}`;
+
+      window.open(`https://wa.me/923295065343?text=${encodeURIComponent(text)}`, '_blank');
+      successMessage.textContent = 'Thank you! Your enquiry is being sent via WhatsApp.';
+      bookingForm.reset();
+    });
+  </script>
+</body>
+</html>
